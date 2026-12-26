@@ -3,10 +3,10 @@
 A complete, animated habit tracker built in Flutter. Onboarding you can play with, sign-in, streaks, moods and insights.
 
 <p>
-  <img src="docs/onboarding.gif" width="190" alt="Onboarding: poke Dot, then throw your habits around">
-  <img src="docs/today.png" width="190" alt="Today: the day's habits and progress">
-  <img src="docs/detail.png" width="190" alt="One habit: streak and calendar">
-  <img src="docs/insights.png" width="190" alt="Insights: the week, moods and rates">
+  <img src="docs/onboarding.gif" width="24%" alt="Onboarding: poke Dot, then throw your habits around">
+  <img src="docs/today.png" width="24%" alt="Today: the day's habits and progress">
+  <img src="docs/detail.png" width="24%" alt="One habit: streak and calendar">
+  <img src="docs/insights.png" width="24%" alt="Insights: the week, moods and rates">
 </p>
 
 ## Run it
