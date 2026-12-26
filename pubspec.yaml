@@ -1,0 +1,26 @@
+name: habit_tracker
+description: "Habit Tracker, an animated Flutter app kit."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Syne
+      fonts:
+        - asset: fonts/Syne_700Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter_400Regular.ttf
+          weight: 400
+        - asset: fonts/Inter_600SemiBold.ttf
+          weight: 600
